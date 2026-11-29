@@ -1,0 +1,13 @@
+build/
+out/
+app/build-preview/
+app/data/*.dksh
+*.elf
+*.nro
+*.nacp
+*.nso
+*.nsp
+*.npdm
+*.map
+*.lst
+.DS_Store

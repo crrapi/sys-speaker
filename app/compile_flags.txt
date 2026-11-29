@@ -1,0 +1,9 @@
+-std=gnu11
+-D__SWITCH__
+-DGFX_GPU
+-I/opt/devkitpro/libnx/include
+-I/opt/devkitpro/portlibs/switch/include
+-Isource
+-Isource/render
+-I../common
+-Ibuild
